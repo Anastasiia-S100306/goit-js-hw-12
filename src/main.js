@@ -12,7 +12,7 @@ import {
 
 import { getImagesByQuery } from './js/pixabay-api';
 
-const form = document.querySelector('form');
+const form = document.querySelector('.form');
 const loadMoreBtn = document.querySelector('.load-more');
 
 let currentQuery = '';
